@@ -1,10 +1,61 @@
-body {
-    text-align: center;
+* {
+    box-sizing: border-box;
 }
 
-div {
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 360px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background: #111827;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#code {
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+#box {
     height: 100px;
-    width: 500px;
-    border: 1px solid black;
-    margin: auto;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#history {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+}
+
+.chip {
+    height: 30px;
+    border-radius: 6px;
+    font-size: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
